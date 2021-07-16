@@ -31,7 +31,6 @@ The store app is a software that helps customers purchase products from your bus
 * Use Moq and Sqlite for testing
 * DB methods should be tested
 * Data should be persisted, (no data should be hard coded)
-* You should use PostgreSQL DB
 * Use code first approach to establish a connection to your DB
 * WebApp should be deployed using Azure App Services
 * A CI/CD pipeline should be established use Azure Pipelines
